@@ -818,6 +818,13 @@ footer p {
         font-size: 12px;
         padding: 7px 12px;
     }
+
+    .hero .wrap > div:first-child > a.btn + a.btn {
+        display: flex;
+        width: fit-content;
+        margin-left: 0;
+        margin-top: 12px;
+    }
 }
 
 @media (min-width: 641px) and (max-width: 1024px) {
