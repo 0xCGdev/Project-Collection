@@ -149,7 +149,7 @@ nav a:hover {
     font-weight: 600;
     letter-spacing: 0.02em;
     margin-bottom: 14px;
-    color: var(--cream);
+    color: #fff;
 }
 .hero p.lead {
     max-width: 46ch;
@@ -197,7 +197,7 @@ nav a:hover {
 }
 .count small {
     font: 500 12px var(--sans);
-    color: var(--cream);
+    color: #fff;
 }
 .btn {
     display: inline-flex;
