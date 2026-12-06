@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <title>Timeless Jodoh – Pergelaran Teater Tari</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="/style.css" />
+    </head>
+    <body>
+        <nav>
+            <div class="wrap">
+                <b>Timeless Jodoh</b>
+                <ul>
+                    <li><a href="#tentang">Tentang</a></li>
+                    <li><a href="#jadwal">Jadwal</a></li>
+                    <li><a href="#tiket">Tiket</a></li>
+                    <li><a href="#lokasi">Lokasi</a></li>
+                </ul>
+                <a class="nav-cta" href="#tiket">Beli tiket</a>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="wrap">
+                <div>
+                    <h1><span>Pergelaran Teater Tari</span>Timeless Jodoh</h1>
+                    <p class="lead">Perjalanan manusia menemukan pasangan hidup, dibawakan lewat gerak, peran, musik, dan dialog berbahasa Indonesia. Naskah karya Rob Hammink, dipentaskan mahasiswa Pendidikan Seni Tari UPI angkatan 2025.</p>
+                    <div class="meta">
+                        <div>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="5" width="18" height="16" rx="3" />
+                                <path d="M3 10h18M8 3v4M16 3v4" /></svg
+                            >Selasa, 19 Januari 2027
+                        </div>
+                        <div>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z" />
+                                <circle cx="12" cy="10" r="2.5" /></svg
+                            >Gedung Amphitheater UPI, Bandung
+                        </div>
+                    </div>
+                    <div class="count" id="count" role="timer" aria-label="Hitung mundur menuju pertunjukan">
+                        <div><b id="d">--</b><small>hari</small></div>
+                        <div><b id="h">--</b><small>jam</small></div>
+                        <div><b id="m">--</b><small>menit</small></div>
+                        <div><b id="s">--</b><small>detik</small></div>
+                    </div>
+                    <a class="btn" href="#tiket">Beli tiket mulai Rp 20.000</a><a class="btn ghost" href="#jadwal">Lihat jadwal</a>
+                </div>
+                <img class="art" src="/asset/timeless-jodoh-logo.webp" alt="Logo Timeless Jodoh" />
+            </div>
+        </header>
+
+        <section id="tentang">
+            <div class="wrap about">
+                <div>
+                    <h2>Tentang pertunjukan</h2>
+                    <p>Pertemuan, perkenalan, perbedaan karakter, konflik, hingga proses menemukan pasangan hidup: semuanya dekat dengan pengalaman kita. “Timeless Jodoh” mengangkatnya ke panggung sebagai teater tari yang menghibur sekaligus mengajak penonton merenung.</p>
+                    <p>Pertunjukan ini lahir dari kolaborasi mahasiswa Pendidikan Seni Tari FPSD UPI dengan seniman asal Belanda, Rob Hammink, sebagai pertukaran budaya dan wawasan artistik lintas negara.</p>
+                </div>
+                <div class="tags" aria-label="Unsur pertunjukan"><span>Tari kontemporer</span><span>Seni peran</span><span>Musik</span><span>Dialog bahasa Indonesia</span><span>Pencahayaan</span><span>Proyeksi visual</span><span>Kolaborasi Indonesia–Belanda</span></div>
+            </div>
+        </section>
+
+        <section id="jadwal" class="sessions">
+            <div class="wrap">
+                <h2>Jadwal pertunjukan</h2>
+                <div class="grid2">
+                    <div class="card">
+                        <h3>Sesi 1</h3>
+                        <div class="time">13.00–16.00 WIB</div>
+                        <ul>
+                            <li>Open gate pukul 12.00</li>
+                            <li>Sambutan dan penyerahan cenderamata</li>
+                            <li>Pergelaran teater tari “Jodoh”</li>
+                            <li>Doorprize untuk 5 orang, lalu foto bersama</li>
+                        </ul>
+                    </div>
+                    <div class="card navy">
+                        <h3>Sesi 2</h3>
+                        <div class="time">19.30–22.00 WIB</div>
+                        <ul>
+                            <li>Pertunjukan malam hari</li>
+                            <li>Susunan acara serupa dengan sesi 1</li>
+                            <li>Doorprize untuk 5 orang, lalu foto bersama</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tiket">
+            <div class="wrap">
+                <h2>Beli tiket</h2>
+                <form class="buy" id="form" novalidate>
+                    <div>
+                        <fieldset>
+                            <legend>Pilih sesi</legend>
+                            <div class="seg">
+                                <div>
+                                    <input type="radio" name="sesi" id="s1" value="Sesi 1 · 13.00 WIB" checked /><label for="s1">Sesi 1<small>13.00–16.00 WIB</small></label>
+                                </div>
+                                <div>
+                                    <input type="radio" name="sesi" id="s2" value="Sesi 2 · 19.30 WIB" /><label for="s2">Sesi 2<small>19.30–22.00 WIB</small></label>
+                                </div>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend>Pilih tahap pre-sale</legend>
+                            <div class="tiers" id="tiers"></div>
+                        </fieldset>
+                        <fieldset>
+                            <legend>Jumlah tiket</legend>
+                            <div class="stepper"><button type="button" id="minus" aria-label="Kurangi">−</button><output id="qty" aria-live="polite">1</output><button type="button" id="plus" aria-label="Tambah">+</button></div>
+                            <small style="font: 500 13px var(--sans); color: var(--muted); margin-left: 10px">Maksimal 6 tiket per pesanan</small>
+                        </fieldset>
+                        <fieldset>
+                            <legend>Data pemesan</legend>
+                            <div class="field"><label for="nama">Nama lengkap</label><input type="text" id="nama" autocomplete="name" /></div>
+                            <div class="field"><label for="email">Email</label><input type="email" id="email" autocomplete="email" /></div>
+                            <div class="field"><label for="wa">Nomor WhatsApp</label><input type="tel" id="wa" autocomplete="tel" placeholder="08xxxxxxxxxx" /></div>
+                        </fieldset>
+                    </div>
+                    <aside class="summary" aria-live="polite">
+                        <div id="order">
+                            <h3>Ringkasan pesanan</h3>
+                            <dl>
+                                <div>
+                                    <dt>Sesi</dt>
+                                    <dd id="o-sesi"></dd>
+                                </div>
+                                <div>
+                                    <dt>Tahap</dt>
+                                    <dd id="o-tier"></dd>
+                                </div>
+                                <div>
+                                    <dt>Harga satuan</dt>
+                                    <dd id="o-price"></dd>
+                                </div>
+                                <div>
+                                    <dt>Jumlah</dt>
+                                    <dd id="o-qty"></dd>
+                                </div>
+                            </dl>
+                            <div class="total"><span>Total</span><b id="o-total"></b></div>
+                            <button class="btn" type="submit" id="pay-button">Lanjut ke pembayaran</button>
+                            <div class="err" id="err" role="alert"></div>
+                        </div>
+                        <div class="done" id="done">
+                            <h3 id="done-title">Menunggu pembayaran</h3>
+                            <p class="note" style="margin: 0" id="done-description">Pesanan masih menunggu pembayaran. Tiket dan QR Code belum diterbitkan.</p>
+                            <div class="code" id="code" hidden></div>
+                            <dl id="done-sum"></dl>
+                            <p class="note" id="pay-note"></p>
+                            <div id="payment-status" class="note" aria-live="polite"></div>
+                            <div id="ticket-results" class="ticket-results" hidden></div>
+                            <button class="btn" type="button" id="again">Buat pesanan lain</button>
+                        </div>
+                    </aside>
+                </form>
+            </div>
+        </section>
+
+        <section id="lokasi" class="sessions">
+            <div class="wrap grid2">
+                <div class="card">
+                    <h3>Lokasi</h3>
+                    <p style="margin: 8px 0 0">Gedung Amphitheater, Universitas Pendidikan Indonesia, Bandung.</p>
+                </div>
+                <div class="card">
+                    <h3>Untuk siapa</h3>
+                    <p style="margin: 8px 0 0">Pelajar SD sampai SMA/SMK, mahasiswa dan civitas akademika, seniman, komunitas budaya, warga negara asing di Bandung, dan masyarakat umum.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="wrap cols">
+                <div>
+                    <h3>Timeless Jodoh</h3>
+                    <p>Program Studi Pendidikan Seni Tari</p>
+                    <p>Fakultas Pendidikan Seni dan Desain</p>
+                    <p>Universitas Pendidikan Indonesia, Bandung 2026</p>
+                </div>
+                <div>
+                    <h3>Tim inti</h3>
+                    <p>Sutradara: Sekar Ayu Mayasri</p>
+                    <p>Pimpinan produksi: Inka Wahyu Nur Aprilia</p>
+                    <p>Dramaturg: Anisa Pulka</p>
+                    <p>Dosen pembimbing: Agus Supriyatna, S.Sn., M.Pd.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="/script.js"></script>
+    </body>
+</html>
