@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5c0000">
+  <meta name="description" content="Halaman check-in resmi panitia Timeless Jodoh."><title>Ticket Check-in – Timeless Jodoh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./scanner.css">
+  <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+</head>
+<body>
+  <div class="topbar">
+    <a class="brand" href="#"><img src="./assets/timeless-jodoh-logo.webp" alt="Timeless Jodoh"><span>Timeless Jodoh<small>EVENT CHECK-IN</small></span></a>
+    <span class="event-date">19 JANUARI 2027 <i>·</i> UPI BANDUNG</span>
+  </div>
+
+  <main class="page">
+    <section class="intro">
+      <p class="eyebrow">SELAMAT DATANG, PANITIA</p>
+      <h1>Ticket <em>Check-in</em></h1>
+      <p>Scan QR Code pada e-ticket untuk memvalidasi tiket masuk pertunjukan.</p>
+    </section>
+
+    <section class="login-card panel" id="login-view">
+      <div class="panel-mark">TJ</div>
+      <p class="eyebrow">PANITIA / STAFF ACCESS</p>
+      <h2>Masuk ke scanner</h2>
+      <p class="muted">Gunakan password akses yang diberikan oleh administrator acara.</p>
+      <form id="login-form">
+        <label for="password">Password scanner</label>
+        <div class="password-wrap"><input id="password" type="password" autocomplete="current-password" placeholder="Masukkan password" required><button type="button" id="toggle-password" aria-label="Tampilkan password">LIHAT</button></div>
+        <button class="primary-btn" type="submit" id="login-button">Masuk <span>→</span></button>
+        <p class="form-error" id="login-error" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="scanner-view" hidden>
+      <div class="stats">
+        <div class="stat panel"><span>Total tiket</span><b id="stat-total">—</b></div>
+        <div class="stat panel"><span>Sudah check-in</span><b id="stat-used">—</b></div>
+        <div class="stat panel"><span>Belum masuk</span><b id="stat-left">—</b></div>
+      </div>
+
+      <div class="scanner-layout">
+        <section class="scan-card panel">
+          <div class="section-head"><div><p class="eyebrow">VALIDASI TIKET</p><h2>Scan QR Code</h2></div><span class="live-dot">SCANNER READY</span></div>
+          <div class="camera-frame"><div id="reader"></div><div class="camera-hint" id="camera-hint">Arahkan kamera ke QR Code pada e-ticket</div></div>
+          <div class="camera-actions">
+            <button class="primary-btn" id="start-camera" type="button">Aktifkan kamera <span>↗</span></button>
+            <button class="secondary-btn" id="stop-camera" type="button" disabled>Hentikan</button>
+          </div>
+          <div class="manual">
+            <div class="manual-title"><span></span> ATAU MASUKKAN KODE QR</div>
+            <form id="manual-form"><input id="manual-code" autocomplete="off" placeholder="Tempel / masukkan isi QR Code"><button type="submit" aria-label="Validasi kode">→</button></form>
+          </div>
+          <div class="scan-error" id="scan-error" role="alert"></div>
+        </section>
+
+        <aside class="result-card panel">
+          <p class="eyebrow">HASIL PEMERIKSAAN</p>
+          <div class="result-empty" id="result-empty"><div class="qr-symbol">⌗</div><h3>Menunggu scan</h3><p>Hasil validasi tiket akan muncul di sini.</p></div>
+          <div class="result-content" id="result-content" hidden>
+            <div class="result-icon" id="result-icon">✓</div>
+            <p class="result-status" id="result-status">VALID</p>
+            <h3 id="result-title">Check-in berhasil</h3>
+            <dl><div><dt>Nama pemegang</dt><dd id="result-name">—</dd></div><div><dt>Kode tiket</dt><dd id="result-code">—</dd></div><div><dt>Sesi</dt><dd id="result-session">—</dd></div><div><dt>Status</dt><dd id="result-time">—</dd></div></dl>
+            <button class="secondary-btn full" id="scan-next" type="button">Scan tiket berikutnya</button>
+          </div>
+          <div class="result-foot">Setiap QR Code hanya dapat digunakan satu kali.</div>
+        </aside>
+      </div>
+      <footer class="scanner-footer"><span>TIMELESS JODOH · EVENT CHECK-IN</span><button id="logout" type="button">Keluar dari scanner</button></footer>
+    </section>
+  </main>
+  <script src="./scanner.js"></script>
+</body>
+</html>
